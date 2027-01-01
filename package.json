@@ -14,7 +14,11 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
-    "ts-jest": "^29.4.14",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "glob": "15.0.21",
+    "minimatch": "11.0.33"
   }
 }

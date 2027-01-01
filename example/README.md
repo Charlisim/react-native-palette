@@ -22,7 +22,7 @@ The `ios/` and `android/` directories are prebuild output. Git ignores them. Do 
 
 ## Versions
 
-Expo SDK 57 (`expo` 57.0.27), React Native 0.86.3, React 19.2.3, New Architecture on.
+Expo SDK 57 (`expo` 57.0.34), React Native 0.86.3, React 19.2.3, New Architecture on.
 The application needs a development build. Expo Go does not contain the local native module.
 
 ## Requirements
