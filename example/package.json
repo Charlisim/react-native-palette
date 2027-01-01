@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
-    "@expo/metro-runtime": "~57.0.16",
-    "expo": "~57.0.27",
+    "@expo/metro-runtime": "~57.0.19",
+    "expo": "~57.0.34",
     "expo-blur": "~57.0.3",
-    "expo-glass-effect": "~57.0.4",
+    "expo-glass-effect": "~57.0.5",
     "expo-status-bar": "~57.0.1",
     "html2canvas-pro": "^2.5.2",
     "react": "19.2.3",
@@ -26,5 +26,9 @@
     "ios": "expo run:ios",
     "web": "expo start --web"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "glob": "15.0.21",
+    "minimatch": "11.0.33"
+  }
 }
